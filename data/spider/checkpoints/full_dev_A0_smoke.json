@@ -1,0 +1,31 @@
+{
+  "runId": 61,
+  "entries": {
+    "spider_dev_000001": {
+      "status": "success",
+      "runItemId": 2735,
+      "externalDbId": "concert_singer",
+      "evaluation": {
+        "executionAccuracy": 1,
+        "sqlExactMatch": 1,
+        "answerAccuracy": 1
+      },
+      "errorMessage": null,
+      "updatedAt": "2026-05-23T14:26:04.366Z"
+    },
+    "spider_dev_000002": {
+      "status": "success",
+      "runItemId": 2738,
+      "externalDbId": "concert_singer",
+      "evaluation": {
+        "executionAccuracy": 1,
+        "sqlExactMatch": 1,
+        "answerAccuracy": 1
+      },
+      "errorMessage": null,
+      "updatedAt": "2026-05-23T14:26:08.084Z"
+    }
+  },
+  "mode": "A0",
+  "updatedAt": "2026-05-23T14:26:08.084Z"
+}

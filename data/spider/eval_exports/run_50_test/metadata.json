@@ -1,0 +1,713 @@
+{
+  "runId": 50,
+  "exportedAt": "2026-05-23T12:30:50.687Z",
+  "itemCount": 100,
+  "files": {
+    "predicted": "predicted.sql",
+    "gold": "gold.sql",
+    "questionCodes": "question_codes.json",
+    "metadata": "metadata.json"
+  },
+  "questions": [
+    {
+      "runItemId": 1840,
+      "benchmarkQuestionId": 44,
+      "questionCode": "spider_dev_000011",
+      "externalDbId": "concert_singer",
+      "questionText": "Show all countries and the number of singers in each country."
+    },
+    {
+      "runItemId": 1860,
+      "benchmarkQuestionId": 52,
+      "questionCode": "spider_dev_000019",
+      "externalDbId": "concert_singer",
+      "questionText": "What is the name and capacity for the stadium with highest average attendance?"
+    },
+    {
+      "runItemId": 1900,
+      "benchmarkQuestionId": 63,
+      "questionCode": "spider_dev_000030",
+      "externalDbId": "concert_singer",
+      "questionText": "What are the names of the stadiums without any concerts?"
+    },
+    {
+      "runItemId": 1820,
+      "benchmarkQuestionId": 66,
+      "questionCode": "spider_dev_000033",
+      "externalDbId": "concert_singer",
+      "questionText": "What are the names of all stadiums that did not have a concert in 2014?"
+    },
+    {
+      "runItemId": 1880,
+      "benchmarkQuestionId": 75,
+      "questionCode": "spider_dev_000042",
+      "externalDbId": "concert_singer",
+      "questionText": "Find the name and location of the stadiums which some concerts happened in the years of both 2014 and 2015."
+    },
+    {
+      "runItemId": 1909,
+      "benchmarkQuestionId": 108,
+      "questionCode": "spider_dev_000075",
+      "externalDbId": "pets_1",
+      "questionText": "What is the average weight for each type of pet?"
+    },
+    {
+      "runItemId": 1829,
+      "benchmarkQuestionId": 109,
+      "questionCode": "spider_dev_000076",
+      "externalDbId": "pets_1",
+      "questionText": "Find the first name and age of students who have a pet."
+    },
+    {
+      "runItemId": 1849,
+      "benchmarkQuestionId": 112,
+      "questionCode": "spider_dev_000079",
+      "externalDbId": "pets_1",
+      "questionText": "What is the id of the pet owned by the student whose last name is 'Smith'?"
+    },
+    {
+      "runItemId": 1869,
+      "benchmarkQuestionId": 117,
+      "questionCode": "spider_dev_000084",
+      "externalDbId": "pets_1",
+      "questionText": "Find the last name of the student who has a cat that is age 3."
+    },
+    {
+      "runItemId": 1889,
+      "benchmarkQuestionId": 118,
+      "questionCode": "spider_dev_000085",
+      "externalDbId": "pets_1",
+      "questionText": "What is the last name of the student who has a cat that is 3 years old?"
+    },
+    {
+      "runItemId": 1879,
+      "benchmarkQuestionId": 157,
+      "questionCode": "spider_dev_000124",
+      "externalDbId": "car_1",
+      "questionText": "What are the countries having at least one car maker? List name and id."
+    },
+    {
+      "runItemId": 1819,
+      "benchmarkQuestionId": 160,
+      "questionCode": "spider_dev_000127",
+      "externalDbId": "car_1",
+      "questionText": "What is the number of cars with a horsepower greater than 150?"
+    },
+    {
+      "runItemId": 1839,
+      "benchmarkQuestionId": 170,
+      "questionCode": "spider_dev_000137",
+      "externalDbId": "car_1",
+      "questionText": "What is the average horsepower for all cars produced before 1980 ?"
+    },
+    {
+      "runItemId": 1859,
+      "benchmarkQuestionId": 189,
+      "questionCode": "spider_dev_000156",
+      "externalDbId": "car_1",
+      "questionText": "What is the horsepower of the car with the largest accelerate?"
+    },
+    {
+      "runItemId": 1899,
+      "benchmarkQuestionId": 196,
+      "questionCode": "spider_dev_000163",
+      "externalDbId": "car_1",
+      "questionText": "What is the number of countries with more than 2 car makers ?"
+    },
+    {
+      "runItemId": 1845,
+      "benchmarkQuestionId": 217,
+      "questionCode": "spider_dev_000184",
+      "externalDbId": "flight_2",
+      "questionText": "List all airline names and their abbreviations in \"USA\"."
+    },
+    {
+      "runItemId": 1905,
+      "benchmarkQuestionId": 228,
+      "questionCode": "spider_dev_000195",
+      "externalDbId": "flight_2",
+      "questionText": "Give the airline with abbreviation 'UAL'."
+    },
+    {
+      "runItemId": 1825,
+      "benchmarkQuestionId": 249,
+      "questionCode": "spider_dev_000216",
+      "externalDbId": "flight_2",
+      "questionText": "How many 'United Airlines' flights go to Airport 'ASY'?"
+    },
+    {
+      "runItemId": 1885,
+      "benchmarkQuestionId": 253,
+      "questionCode": "spider_dev_000220",
+      "externalDbId": "flight_2",
+      "questionText": "How many United Airlines flights go to City 'Aberdeen'?"
+    },
+    {
+      "runItemId": 1865,
+      "benchmarkQuestionId": 268,
+      "questionCode": "spider_dev_000235",
+      "externalDbId": "flight_2",
+      "questionText": "Which airlines have a flight with source airport AHD?"
+    },
+    {
+      "runItemId": 1864,
+      "benchmarkQuestionId": 299,
+      "questionCode": "spider_dev_000266",
+      "externalDbId": "employee_hire_evaluation",
+      "questionText": "Which cities do more than one employee under age 30 come from?"
+    },
+    {
+      "runItemId": 1884,
+      "benchmarkQuestionId": 311,
+      "questionCode": "spider_dev_000278",
+      "externalDbId": "employee_hire_evaluation",
+      "questionText": "find the name of employee who was awarded the most times in the evaluation."
+    },
+    {
+      "runItemId": 1824,
+      "benchmarkQuestionId": 313,
+      "questionCode": "spider_dev_000280",
+      "externalDbId": "employee_hire_evaluation",
+      "questionText": "Find the name of the employee who got the highest one time bonus."
+    },
+    {
+      "runItemId": 1844,
+      "benchmarkQuestionId": 325,
+      "questionCode": "spider_dev_000292",
+      "externalDbId": "employee_hire_evaluation",
+      "questionText": "Give me all the information about hiring."
+    },
+    {
+      "runItemId": 1904,
+      "benchmarkQuestionId": 328,
+      "questionCode": "spider_dev_000295",
+      "externalDbId": "employee_hire_evaluation",
+      "questionText": "Find the districts in which there are both shops selling less than 3000 products and shops selling more than 10000 products."
+    },
+    {
+      "runItemId": 1882,
+      "benchmarkQuestionId": 383,
+      "questionCode": "spider_dev_000350",
+      "externalDbId": "cre_Doc_Template_Mgt",
+      "questionText": "What is the template type descriptions for template type code \"AD\"."
+    },
+    {
+      "runItemId": 1842,
+      "benchmarkQuestionId": 391,
+      "questionCode": "spider_dev_000358",
+      "externalDbId": "cre_Doc_Template_Mgt",
+      "questionText": "How many paragraphs in total?"
+    },
+    {
+      "runItemId": 1822,
+      "benchmarkQuestionId": 394,
+      "questionCode": "spider_dev_000361",
+      "externalDbId": "cre_Doc_Template_Mgt",
+      "questionText": "Count the number of paragraphs in the document named 'Summer Show'."
+    },
+    {
+      "runItemId": 1902,
+      "benchmarkQuestionId": 399,
+      "questionCode": "spider_dev_000366",
+      "externalDbId": "cre_Doc_Template_Mgt",
+      "questionText": "Show all paragraph texts for the document \"Customer reviews\"."
+    },
+    {
+      "runItemId": 1862,
+      "benchmarkQuestionId": 407,
+      "questionCode": "spider_dev_000374",
+      "externalDbId": "cre_Doc_Template_Mgt",
+      "questionText": "What is the document id and name with greatest number of paragraphs?"
+    },
+    {
+      "runItemId": 1841,
+      "benchmarkQuestionId": 419,
+      "questionCode": "spider_dev_000386",
+      "externalDbId": "course_teach",
+      "questionText": "What are the age and hometown of teachers?"
+    },
+    {
+      "runItemId": 1821,
+      "benchmarkQuestionId": 433,
+      "questionCode": "spider_dev_000400",
+      "externalDbId": "course_teach",
+      "questionText": "Show names of teachers and the courses they are arranged to teach."
+    },
+    {
+      "runItemId": 1901,
+      "benchmarkQuestionId": 434,
+      "questionCode": "spider_dev_000401",
+      "externalDbId": "course_teach",
+      "questionText": "What is the name of each teacher and what course they teach?"
+    },
+    {
+      "runItemId": 1861,
+      "benchmarkQuestionId": 435,
+      "questionCode": "spider_dev_000402",
+      "externalDbId": "course_teach",
+      "questionText": "Show names of teachers and the courses they are arranged to teach in ascending alphabetical order of the teacher's name."
+    },
+    {
+      "runItemId": 1881,
+      "benchmarkQuestionId": 439,
+      "questionCode": "spider_dev_000406",
+      "externalDbId": "course_teach",
+      "questionText": "Show names of teachers and the number of courses they teach."
+    },
+    {
+      "runItemId": 1906,
+      "benchmarkQuestionId": 446,
+      "questionCode": "spider_dev_000413",
+      "externalDbId": "museum_visit",
+      "questionText": "Find the names of the visitors whose membership level is higher than 4, and order the results by the level from high to low."
+    },
+    {
+      "runItemId": 1826,
+      "benchmarkQuestionId": 448,
+      "questionCode": "spider_dev_000415",
+      "externalDbId": "museum_visit",
+      "questionText": "Find the name and membership level of the visitors whose membership level is higher than 4, and sort by their age from old to young."
+    },
+    {
+      "runItemId": 1866,
+      "benchmarkQuestionId": 455,
+      "questionCode": "spider_dev_000422",
+      "externalDbId": "museum_visit",
+      "questionText": "What are the id and name of the museum visited most times?"
+    },
+    {
+      "runItemId": 1846,
+      "benchmarkQuestionId": 457,
+      "questionCode": "spider_dev_000424",
+      "externalDbId": "museum_visit",
+      "questionText": "Find the name and age of the visitor who bought the most tickets at once."
+    },
+    {
+      "runItemId": 1886,
+      "benchmarkQuestionId": 462,
+      "questionCode": "spider_dev_000429",
+      "externalDbId": "museum_visit",
+      "questionText": "How many museums were opened after 2013 or before 2008?"
+    },
+    {
+      "runItemId": 1916,
+      "benchmarkQuestionId": 468,
+      "questionCode": "spider_dev_000435",
+      "externalDbId": "wta_1",
+      "questionText": "What are the first names and birth dates of players from the USA?"
+    },
+    {
+      "runItemId": 1857,
+      "benchmarkQuestionId": 494,
+      "questionCode": "spider_dev_000461",
+      "externalDbId": "wta_1",
+      "questionText": "What is the first name and country code of the player with the most tours?"
+    },
+    {
+      "runItemId": 1877,
+      "benchmarkQuestionId": 499,
+      "questionCode": "spider_dev_000466",
+      "externalDbId": "wta_1",
+      "questionText": "Find the name of the winner who has the highest rank points and participated in the Australian Open tourney."
+    },
+    {
+      "runItemId": 1897,
+      "benchmarkQuestionId": 507,
+      "questionCode": "spider_dev_000474",
+      "externalDbId": "wta_1",
+      "questionText": "find the number of players for each country."
+    },
+    {
+      "runItemId": 1837,
+      "benchmarkQuestionId": 511,
+      "questionCode": "spider_dev_000478",
+      "externalDbId": "wta_1",
+      "questionText": "Find the codes of countries that have more than 50 players."
+    },
+    {
+      "runItemId": 1838,
+      "benchmarkQuestionId": 530,
+      "questionCode": "spider_dev_000497",
+      "externalDbId": "battle_death",
+      "questionText": "What are the death and injury situations caused by the ship with tonnage 't'?"
+    },
+    {
+      "runItemId": 1858,
+      "benchmarkQuestionId": 531,
+      "questionCode": "spider_dev_000498",
+      "externalDbId": "battle_death",
+      "questionText": "What are the name and results of the battles when the bulgarian commander is not 'Boril'"
+    },
+    {
+      "runItemId": 1878,
+      "benchmarkQuestionId": 537,
+      "questionCode": "spider_dev_000504",
+      "externalDbId": "battle_death",
+      "questionText": "How many battles did not lose any ship with tonnage '225'?"
+    },
+    {
+      "runItemId": 1818,
+      "benchmarkQuestionId": 538,
+      "questionCode": "spider_dev_000505",
+      "externalDbId": "battle_death",
+      "questionText": "List the name and date the battle that has lost the ship named 'Lettice' and the ship named 'HMS Atalanta'"
+    },
+    {
+      "runItemId": 1898,
+      "benchmarkQuestionId": 539,
+      "questionCode": "spider_dev_000506",
+      "externalDbId": "battle_death",
+      "questionText": "Show names, results and bulgarian commanders of the battles with no ships lost in the 'English Channel'."
+    },
+    {
+      "runItemId": 1917,
+      "benchmarkQuestionId": 540,
+      "questionCode": "spider_dev_000507",
+      "externalDbId": "battle_death",
+      "questionText": "What are the notes of the death events which has substring 'East'?"
+    },
+    {
+      "runItemId": 1853,
+      "benchmarkQuestionId": 577,
+      "questionCode": "spider_dev_000544",
+      "externalDbId": "student_transcripts_tracking",
+      "questionText": "Which semesters do not have any student enrolled? List the semester name."
+    },
+    {
+      "runItemId": 1873,
+      "benchmarkQuestionId": 593,
+      "questionCode": "spider_dev_000560",
+      "externalDbId": "student_transcripts_tracking",
+      "questionText": "Whose permanent address is different from his or her current address? List his or her first name."
+    },
+    {
+      "runItemId": 1912,
+      "benchmarkQuestionId": 613,
+      "questionCode": "spider_dev_000580",
+      "externalDbId": "student_transcripts_tracking",
+      "questionText": "List all the student details in reversed lexicographical order."
+    },
+    {
+      "runItemId": 1893,
+      "benchmarkQuestionId": 614,
+      "questionCode": "spider_dev_000581",
+      "externalDbId": "student_transcripts_tracking",
+      "questionText": "What other details can you tell me about students in reverse alphabetical order?"
+    },
+    {
+      "runItemId": 1833,
+      "benchmarkQuestionId": 615,
+      "questionCode": "spider_dev_000582",
+      "externalDbId": "student_transcripts_tracking",
+      "questionText": "Describe the section h."
+    },
+    {
+      "runItemId": 1874,
+      "benchmarkQuestionId": 621,
+      "questionCode": "spider_dev_000588",
+      "externalDbId": "tvshow",
+      "questionText": "List all cartoon directed by \"Ben Jones\"."
+    },
+    {
+      "runItemId": 1913,
+      "benchmarkQuestionId": 625,
+      "questionCode": "spider_dev_000592",
+      "externalDbId": "tvshow",
+      "questionText": "list all cartoon titles and their directors ordered by their air date"
+    },
+    {
+      "runItemId": 1854,
+      "benchmarkQuestionId": 628,
+      "questionCode": "spider_dev_000595",
+      "externalDbId": "tvshow",
+      "questionText": "What are the titles of all cartoons directed by Ben Jones or Brandon Vietti?"
+    },
+    {
+      "runItemId": 1894,
+      "benchmarkQuestionId": 644,
+      "questionCode": "spider_dev_000611",
+      "externalDbId": "tvshow",
+      "questionText": "What is the series name of the TV Channel that shows the cartoon \"The Rise of the Blue Beetle\"?"
+    },
+    {
+      "runItemId": 1834,
+      "benchmarkQuestionId": 673,
+      "questionCode": "spider_dev_000640",
+      "externalDbId": "tvshow",
+      "questionText": "find the pixel aspect ratio and nation of the tv channels that do not use English."
+    },
+    {
+      "runItemId": 1910,
+      "benchmarkQuestionId": 684,
+      "questionCode": "spider_dev_000651",
+      "externalDbId": "poker_player",
+      "questionText": "What are the earnings of poker players, ordered descending by value?"
+    },
+    {
+      "runItemId": 1830,
+      "benchmarkQuestionId": 685,
+      "questionCode": "spider_dev_000652",
+      "externalDbId": "poker_player",
+      "questionText": "List the final tables made and the best finishes of poker players."
+    },
+    {
+      "runItemId": 1870,
+      "benchmarkQuestionId": 692,
+      "questionCode": "spider_dev_000659",
+      "externalDbId": "poker_player",
+      "questionText": "Return the maximum final tables made across all poker players who have earnings below 200000."
+    },
+    {
+      "runItemId": 1890,
+      "benchmarkQuestionId": 694,
+      "questionCode": "spider_dev_000661",
+      "externalDbId": "poker_player",
+      "questionText": "Return the names of all the poker players."
+    },
+    {
+      "runItemId": 1850,
+      "benchmarkQuestionId": 715,
+      "questionCode": "spider_dev_000682",
+      "externalDbId": "poker_player",
+      "questionText": "Show names of people whose nationality is not \"Russia\"."
+    },
+    {
+      "runItemId": 1855,
+      "benchmarkQuestionId": 724,
+      "questionCode": "spider_dev_000691",
+      "externalDbId": "voter_1",
+      "questionText": "What are the maximum and minimum values of area codes?"
+    },
+    {
+      "runItemId": 1914,
+      "benchmarkQuestionId": 727,
+      "questionCode": "spider_dev_000694",
+      "externalDbId": "voter_1",
+      "questionText": "What are the distinct states and create time of all votes?"
+    },
+    {
+      "runItemId": 1875,
+      "benchmarkQuestionId": 728,
+      "questionCode": "spider_dev_000695",
+      "externalDbId": "voter_1",
+      "questionText": "What are the contestant numbers and names of the contestants who had at least two votes?"
+    },
+    {
+      "runItemId": 1835,
+      "benchmarkQuestionId": 732,
+      "questionCode": "spider_dev_000699",
+      "externalDbId": "voter_1",
+      "questionText": "What is the area code in which the most voters voted?"
+    },
+    {
+      "runItemId": 1895,
+      "benchmarkQuestionId": 734,
+      "questionCode": "spider_dev_000701",
+      "externalDbId": "voter_1",
+      "questionText": "List the area codes in which voters voted both for the contestant 'Tabatha Gehling' and the contestant 'Kelly Clauss'."
+    },
+    {
+      "runItemId": 1896,
+      "benchmarkQuestionId": 741,
+      "questionCode": "spider_dev_000708",
+      "externalDbId": "world_1",
+      "questionText": "How much surface area do the countires in the Carribean cover together?"
+    },
+    {
+      "runItemId": 1915,
+      "benchmarkQuestionId": 760,
+      "questionCode": "spider_dev_000727",
+      "externalDbId": "world_1",
+      "questionText": "What is the total surface area of the continents Asia and Europe?"
+    },
+    {
+      "runItemId": 1836,
+      "benchmarkQuestionId": 785,
+      "questionCode": "spider_dev_000752",
+      "externalDbId": "world_1",
+      "questionText": "How many continents speak Chinese?"
+    },
+    {
+      "runItemId": 1876,
+      "benchmarkQuestionId": 803,
+      "questionCode": "spider_dev_000770",
+      "externalDbId": "world_1",
+      "questionText": "What is the official language used in the country the name of whose head of state is Beatrix."
+    },
+    {
+      "runItemId": 1856,
+      "benchmarkQuestionId": 854,
+      "questionCode": "spider_dev_000821",
+      "externalDbId": "world_1",
+      "questionText": "What are the codes of countries where Spanish is spoken by the largest percentage of people?"
+    },
+    {
+      "runItemId": 1868,
+      "benchmarkQuestionId": 860,
+      "questionCode": "spider_dev_000827",
+      "externalDbId": "orchestra",
+      "questionText": "What are the names of conductors whose nationalities are not \"USA\"?"
+    },
+    {
+      "runItemId": 1828,
+      "benchmarkQuestionId": 864,
+      "questionCode": "spider_dev_000831",
+      "externalDbId": "orchestra",
+      "questionText": "What is the average attendance of shows?"
+    },
+    {
+      "runItemId": 1908,
+      "benchmarkQuestionId": 871,
+      "questionCode": "spider_dev_000838",
+      "externalDbId": "orchestra",
+      "questionText": "What are the names of conductors, sorted descending by the number of years they have worked?"
+    },
+    {
+      "runItemId": 1848,
+      "benchmarkQuestionId": 882,
+      "questionCode": "spider_dev_000849",
+      "externalDbId": "orchestra",
+      "questionText": "Please show the different record companies and the corresponding number of orchestras."
+    },
+    {
+      "runItemId": 1888,
+      "benchmarkQuestionId": 884,
+      "questionCode": "spider_dev_000851",
+      "externalDbId": "orchestra",
+      "questionText": "Please show the record formats of orchestras in ascending order of count."
+    },
+    {
+      "runItemId": 1887,
+      "benchmarkQuestionId": 898,
+      "questionCode": "spider_dev_000865",
+      "externalDbId": "network_1",
+      "questionText": "Show the names and grades of each high schooler."
+    },
+    {
+      "runItemId": 1847,
+      "benchmarkQuestionId": 916,
+      "questionCode": "spider_dev_000883",
+      "externalDbId": "network_1",
+      "questionText": "Show the student IDs and numbers of friends corresponding to each."
+    },
+    {
+      "runItemId": 1827,
+      "benchmarkQuestionId": 929,
+      "questionCode": "spider_dev_000896",
+      "externalDbId": "network_1",
+      "questionText": "What are the ids of high school students who do not have friends?"
+    },
+    {
+      "runItemId": 1867,
+      "benchmarkQuestionId": 930,
+      "questionCode": "spider_dev_000897",
+      "externalDbId": "network_1",
+      "questionText": "Show names of all high school students who do not have any friends."
+    },
+    {
+      "runItemId": 1907,
+      "benchmarkQuestionId": 931,
+      "questionCode": "spider_dev_000898",
+      "externalDbId": "network_1",
+      "questionText": "What are the names of students who have no friends?"
+    },
+    {
+      "runItemId": 1843,
+      "benchmarkQuestionId": 968,
+      "questionCode": "spider_dev_000935",
+      "externalDbId": "dog_kennels",
+      "questionText": "What is the name of the breed with the most dogs?"
+    },
+    {
+      "runItemId": 1903,
+      "benchmarkQuestionId": 971,
+      "questionCode": "spider_dev_000938",
+      "externalDbId": "dog_kennels",
+      "questionText": "Tell me the owner id and last name of the owner who spent the most on treatments of his or her dogs."
+    },
+    {
+      "runItemId": 1823,
+      "benchmarkQuestionId": 990,
+      "questionCode": "spider_dev_000957",
+      "externalDbId": "dog_kennels",
+      "questionText": "Which dogs are owned by someone who lives in Virginia? List the owner's first name and the dog's name."
+    },
+    {
+      "runItemId": 1883,
+      "benchmarkQuestionId": 996,
+      "questionCode": "spider_dev_000963",
+      "externalDbId": "dog_kennels",
+      "questionText": "List the emails of the professionals who live in the state of Hawaii or the state of Wisconsin."
+    },
+    {
+      "runItemId": 1863,
+      "benchmarkQuestionId": 1032,
+      "questionCode": "spider_dev_000999",
+      "externalDbId": "dog_kennels",
+      "questionText": "List the first name of all the professionals along with the description of the treatment they have done."
+    },
+    {
+      "runItemId": 1872,
+      "benchmarkQuestionId": 1036,
+      "questionCode": "spider_dev_001003",
+      "externalDbId": "singer",
+      "questionText": "List the name of singers in ascending order of net worth."
+    },
+    {
+      "runItemId": 1911,
+      "benchmarkQuestionId": 1038,
+      "questionCode": "spider_dev_001005",
+      "externalDbId": "singer",
+      "questionText": "What are the birth year and citizenship of singers?"
+    },
+    {
+      "runItemId": 1892,
+      "benchmarkQuestionId": 1039,
+      "questionCode": "spider_dev_001006",
+      "externalDbId": "singer",
+      "questionText": "What are the birth years and citizenships of the singers?"
+    },
+    {
+      "runItemId": 1852,
+      "benchmarkQuestionId": 1051,
+      "questionCode": "spider_dev_001018",
+      "externalDbId": "singer",
+      "questionText": "For each citizenship, what is the maximum net worth?"
+    },
+    {
+      "runItemId": 1832,
+      "benchmarkQuestionId": 1059,
+      "questionCode": "spider_dev_001026",
+      "externalDbId": "singer",
+      "questionText": "For each singer name, what is the total sales for their songs?"
+    },
+    {
+      "runItemId": 1831,
+      "benchmarkQuestionId": 1064,
+      "questionCode": "spider_dev_001031",
+      "externalDbId": "real_estate_properties",
+      "questionText": "How many available features are there in total?"
+    },
+    {
+      "runItemId": 1891,
+      "benchmarkQuestionId": 1065,
+      "questionCode": "spider_dev_001032",
+      "externalDbId": "real_estate_properties",
+      "questionText": "What is the feature type name of feature AirCon?"
+    },
+    {
+      "runItemId": 1851,
+      "benchmarkQuestionId": 1066,
+      "questionCode": "spider_dev_001033",
+      "externalDbId": "real_estate_properties",
+      "questionText": "Show the property type descriptions of properties belonging to that code."
+    },
+    {
+      "runItemId": 1871,
+      "benchmarkQuestionId": 1067,
+      "questionCode": "spider_dev_001034",
+      "externalDbId": "real_estate_properties",
+      "questionText": "What are the names of properties that are either houses or apartments with more than 1 room?"
+    }
+  ]
+}

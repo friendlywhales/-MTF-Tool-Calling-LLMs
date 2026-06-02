@@ -1,0 +1,2 @@
+data/spider/database/**/*.sqlite
+data/spider/database/**/*.sql

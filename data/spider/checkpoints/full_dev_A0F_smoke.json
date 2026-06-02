@@ -1,0 +1,19 @@
+{
+  "runId": 56,
+  "entries": {
+    "spider_dev_000001": {
+      "status": "success",
+      "runItemId": 2134,
+      "externalDbId": "concert_singer",
+      "evaluation": {
+        "executionAccuracy": 1,
+        "sqlExactMatch": 0,
+        "answerAccuracy": 1
+      },
+      "errorMessage": null,
+      "updatedAt": "2026-05-23T12:32:23.224Z"
+    }
+  },
+  "mode": "A0F",
+  "updatedAt": "2026-05-23T12:32:23.224Z"
+}
